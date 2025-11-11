@@ -1,0 +1,159 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1A2349;
+    color: #1A2349;
+    margin: 0;
+    padding: 0;
+    background-image: url("./img/XPTO.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+h1,
+h2,
+h3,
+label,td,th {
+    color: #fff;
+}
+
+#cadastro{
+    padding: 10px;
+    margin: 20px;
+    width: 100%;
+    
+    
+}
+#divimagem {
+    padding: 10px;
+    margin: 60px;
+    width: 100%;
+    margin-top: 10px;
+}
+#divimagem2{
+    padding: 10px;
+    margin: 60px;
+    width: 80%;
+    margin-top: 80px;
+}
+
+
+
+.central {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr;
+   
+    height: 100%;
+    background-color: #211a49;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.dep,
+input[type="date"],
+input[type="text"],
+input[type="number"] {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+
+}
+
+
+button {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* Arquivo CSS */
+#anterior,
+#proximo {
+    display: none;
+}
+
+
+
+/* Estilo para o rótulo personalizado que substituirá o botão */
+.label-file {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.label-file:hover {
+    background-color: #444;
+}
+
+
+/* css do datateble*/
+table.blueTable {
+    border: 1px solid #000028;
+    background-color: #00225b;
+    width: 50%;
+    text-align: left;
+    border-collapse: collapse;
+  }
+  table.blueTable td, table.blueTable th {
+    border: 1px solid #dee9ea;
+    padding: 3px 2px;
+  }
+  table.blueTable tbody td {
+    font-size: 13px;
+  }
+  table.blueTable tr:nth-child(even) {
+    background: #053f71;
+  }
+  table.blueTable thead {
+    background: #214495;
+   
+  }
+  table.blueTable thead th {
+    font-size: 15px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border-left: 2px solid #D0E4F5;
+  }
+
+
+  table.blueTable tfoot td {
+    font-size: 14px;
+  }
+  table.blueTable tfoot .links {
+    text-align: right;
+  }
+  table.blueTable tfoot .links a{
+    display: inline-block;
+    background: #1C6EA4;
+    color: #FFFFFF;
+    padding: 2px 8px;
+    border-radius: 5px;
+  }
+
+/* fim do css do datatable */

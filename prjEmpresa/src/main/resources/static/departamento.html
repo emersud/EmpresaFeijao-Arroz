@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e Pesquisa de Jogos</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+
+<body>
+    <div class="w3-container">
+        <h1>Empresa XPTO</h1>
+    </div>
+
+	<div class="w3-bar w3-black">
+	       <a href="index.html" class="w3-bar-item w3-button">Home</a>
+	       <a href="departamento.html" class="w3-bar-item w3-button">Departamento</a>
+	       <a href="funcionario.html" class="w3-bar-item w3-button">Funcionario</a>
+	       <a href="dependentes.html" class="w3-bar-item w3-button">Dependentes</a>
+	   </div>
+    <div class="central">
+        <div id="cadastro">
+            <h2>Cadastro de Departamentos</h2>
+            <form id="cadastroForm">
+                <label for="name">Nome:</label>
+                <input type="text" id="depnome" name="depnome" required><br>
+               <button type="button" onclick="cadastrarDepartamento(event)">✖️Cadastrar</button>
+			   <button type="button" onclick="pesquisardep()">🔎Pesquisar</button>  
+            </form>
+			
+			<h2>Lista de Departamentos</h2><br>
+					    <main>
+					        <table class="blueTable" id="departamento-tabela">
+					            <thead>
+					                <tr>
+					                    <th>ID</th>
+					                    <th>Nome do Departamento</th>
+					                </tr>
+					            </thead>
+					            <tbody>
+					                <!-- Linhas de resultado serão carregadas aqui -->
+					            </tbody>
+					        </table>
+					    </main>
+        </div>
+        <div id="divimagem2">
+            <img src="./img/Departamento.jpg" style="width:100%;max-width:600px" />
+        </div>
+
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
